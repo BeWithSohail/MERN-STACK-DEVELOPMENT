@@ -232,12 +232,4 @@ Deployment
 
 Author: Md Sohail Alam
 
----
 
-If you want next 👇  
-✅ **React README (frontend)**  
-✅ **API documentation version**  
-✅ **Interview Q&A from this project**  
-✅ **Convert this README to PDF**
-
-Just tell me 👍
